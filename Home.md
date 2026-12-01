@@ -137,26 +137,6 @@ LAYER 0:`
 ITTFTLPuzzleEnd
 ```
 
-# I'm Too Tired For This Life +13 by xxuurruuii
-
-```
-ITTFTLPuzzleStart: I'm Too Tired For This Life +13 by xxuurruuii`
-{"layers":1,"level_author":"xxuurruuii","level_name":"I'm Too Tired For This Life +13","level_replay":"I'm Too Tired For This Life +13$mturn=322$dwwssaawddwwaaddwsssawdwwwaassdwadwddsaawaadsdwwwddsawaasdsssaawaawddssdsdwaaddwwasdsssaaadwwaassddwawdassddwwsawaaswddssaawdwaasswwdddwdsaaassswwwddssadddwaawwaassswddwwdsaaassssswwwdddaasssasddawwwwwdsssssdddaaawwwwddwaassssdddddaaaaawwwwwwddassssssddddddsdwaaaaaaawwwwwwdsassssssdddddddwwssaaaaaaawwwwdssssdddddddwwwwww","map_x_max":10,"map_y_max":10,"starting_hp":3,"target_sky":"0a0a16"}`
-LAYER 0:`
-01,01,01,01,01,01,01,01,01,01,01`
-01,01,01,01,01,-1,-1,-1,01,01,01`
-01,01,-1,04,-1,-1,-1,-1,01,03,01`
-01,01,07,-1,04,-1,-1,01,01,07,01`
-01,01,07,-1,-1,-1,-1,01,01,-1,01`
-01,01,07,01,04,04,04,01,01,-1,01`
-01,01,07,01,-1,02,-1,01,01,-1,01`
-01,-1,-1,01,01,01,01,01,01,-1,01`
-01,-1,-1,-1,-1,-1,-1,-1,-1,-1,01`
-01,01,01,01,01,01,01,01,-1,-1,01`
-01,01,01,01,01,01,01,01,01,01,01`
-ITTFTLPuzzleEnd
-```
-
 # Mutant Butterfly by Green
 
 ```
@@ -212,5 +192,25 @@ LAYER 2:`
 -1,-1,-1,-1,-1,14,14,14,14,14,14,14,14,-1`
 -1,-1,-1,-1,-1,15,15,15,15,15,15,15,15,-1`
 -1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
+ITTFTLPuzzleEnd
+```
+
+# I'm Too Tired For This Life +13 by xxuurruuii
+
+```
+ITTFTLPuzzleStart: I'm Too Tired For This Life +13 by xxuurruuii`
+{"layers":1,"level_author":"xxuurruuii","level_name":"I'm Too Tired For This Life +13","level_replay":"I'm Too Tired For This Life +13$mturn=322$dwwssaawddwwaaddwsssawdwwwaassdwadwddsaawaadsdwwwddsawaasdsssaawaawddssdsdwaaddwwasdsssaaadwwaassddwawdassddwwsawaaswddssaawdwaasswwdddwdsaaassswwwddssadddwaawwaassswddwwdsaaassssswwwdddaasssasddawwwwwdsssssdddaaawwwwddwaassssdddddaaaaawwwwwwddassssssddddddsdwaaaaaaawwwwwwdsassssssdddddddwwssaaaaaaawwwwdssssdddddddwwwwww","map_x_max":10,"map_y_max":10,"starting_hp":3,"target_sky":"0a0a16"}`
+LAYER 0:`
+01,01,01,01,01,01,01,01,01,01,01`
+01,01,01,01,01,-1,-1,-1,01,01,01`
+01,01,-1,04,-1,-1,-1,-1,01,03,01`
+01,01,07,-1,04,-1,-1,01,01,07,01`
+01,01,07,-1,-1,-1,-1,01,01,-1,01`
+01,01,07,01,04,04,04,01,01,-1,01`
+01,01,07,01,-1,02,-1,01,01,-1,01`
+01,-1,-1,01,01,01,01,01,01,-1,01`
+01,-1,-1,-1,-1,-1,-1,-1,-1,-1,01`
+01,01,01,01,01,01,01,01,-1,-1,01`
+01,01,01,01,01,01,01,01,01,01,01`
 ITTFTLPuzzleEnd
 ```
