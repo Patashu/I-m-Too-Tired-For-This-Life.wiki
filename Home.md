@@ -63,6 +63,80 @@ ITTFTLPuzzleEnd
 ITTFTLPuzzleStart: Claustrophobia but possible by enzopuzzlesolver & Slabdrill`{"layers":1,"level_author":"enzopuzzlesolver & Slabdrill","level_name":"Claustrophobia but possible","level_replay":"Claustrophobia but possible$mturn=79$wddsawaaddswaaswsdwddaasdswwdassdwsddwwaaddsawaaddssawaadawaswasaaddwddasaaaaaa","map_x_max":11,"map_y_max":4,"target_sky":"0a0a16"}`LAYER 0:`-1,-1,-1,-1,01,01,01,01,01,01,01,01`01,01,01,01,01,-1,-1,-1,-1,-1,-1,01`01,03,07,-1,-1,-1,-1,02,04,-1,-1,01`01,01,01,01,01,01,01,-1,-1,-1,-1,01`-1,-1,-1,-1,-1,-1,01,01,01,01,01,01`ITTFTLPuzzleEnd
 ```
 
+# long storage room by xxuurruuii
+
+```
+ITTFTLPuzzleStart: long storage room by xxuurruuii`
+{"layers":1,"level_author":"xxuurruuii","level_name":"long storage room","level_replay":"long storage room$mturn=187$swdsdwdsdddwwaasdwdddssaawdsdddwwaasasawaaasswwddddwddssaadwwaasaaaassasdwwwdddddaaaasssdawwwddddwddsaasaaaasssddaawwwddddwdsasaaaasssdddaaaawdwwddwasaasssddddaaaawwwddddwasaaaasssddddddd","map_x_max":9,"map_y_max":6,"starting_hp":2,"target_sky":"0a0a16"}`
+LAYER 0:`
+01,01,01,01,01,01,01,01,01,01`
+01,01,-1,-1,-1,-1,-1,-1,-1,01`
+01,01,02,05,-1,-1,-1,-1,-1,01`
+01,01,04,-1,-1,-1,-1,-1,-1,01`
+01,-1,-1,01,01,01,01,01,01,01`
+01,-1,-1,-1,-1,-1,-1,-1,07,03`
+01,01,01,01,01,01,01,01,01,01`
+ITTFTLPuzzleEnd
+```
+
+# Multipush by xxuurruuii
+
+```
+ITTFTLPuzzleStart: Multipush by xxuurruuii`
+{"layers":2,"level_author":"xxuurruuii","level_name":"Multipush","level_replay":"Multipush$mturn=90$sdddwdwddsawaaassddwsaawdwdsasaawsddwwddsasaawdaawwdsassddddawdsaaawdsddwwassaawdaawwdsasd","map_x_max":8,"map_y_max":5,"starting_hp":3,"target_sky":"0a0a16"}`
+LAYER 0:`
+01,01,01,01,-1,-1,-1,-1,-1`
+01,-1,-1,01,01,01,01,01,01`
+01,-1,-1,-1,-1,-1,-1,-1,01`
+01,02,04,04,04,04,-1,-1,01`
+01,-1,-1,-1,-1,-1,-1,-1,01`
+01,01,01,01,01,01,01,01,01`
+`
+LAYER 1:`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,08,08,08,08,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+ITTFTLPuzzleEnd
+```
+
+# Claustrophobia but possible +1 by enzopuzzlesolver & Slabdrill & xxuurruuii
+
+```
+ITTFTLPuzzleStart: Claustrophobia but possible +1 by enzopuzzlesolver & Slabdrill & xxuurruuii`
+{"layers":1,"level_author":"enzopuzzlesolver & Slabdrill & xxuurruuii","level_name":"Claustrophobia but possible +1","level_replay":"Claustrophobia but possible +1$mturn=65$dwddsawaasdsdwsddwasaawdsdddwwaaswddsasawawdsaadsdwaaaddwdasaaaaa","map_x_max":11,"map_y_max":4,"starting_hp":3,"target_sky":"0a0a16"}`
+LAYER 0:`
+-1,-1,-1,-1,01,01,01,01,01,01,01,01`
+01,01,01,01,01,-1,-1,-1,-1,-1,-1,01`
+03,07,-1,-1,-1,-1,-1,02,04,-1,-1,01`
+01,01,01,01,01,01,01,-1,-1,-1,-1,01`
+-1,-1,-1,-1,-1,-1,01,01,01,01,01,01`
+ITTFTLPuzzleEnd
+```
+
+# I'm Too Tired For This Life +10 by xxuurruuii
+
+```
+ITTFTLPuzzleStart: I'm Too Tired For This Life +10 by xxuurruuii`
+{"layers":1,"level_author":"xxuurruuii","level_name":"I'm Too Tired For This Life +10","level_replay":"I'm Too Tired For This Life +10$mturn=306$awsddwawaaddwswaaadddssaawsddwwasadwasssdwwwadsadddsawaawaddwwddsaswwasdssasaawasdddwdsaawddsasaawwssdddwdwawdasasssaawwddsddwwssaaawaassddwddwwasdssasaaawwddswdaassswwwddsdsaawwaassswwwddsdwawaassssswwwwwddsddwaawaasssssasdwwwwdwassssddaawwwwddassssddddaaaawwwwwwdssssssdddddsdwaaaaaawwwwwdsssssddddddwwww","map_x_max":9,"map_y_max":11,"target_sky":"0a0a16"}`
+LAYER 0:`
+01,01,01,01,01,01,01,01,01,01`
+01,01,01,01,01,-1,-1,-1,01,01`
+01,01,-1,04,-1,-1,-1,-1,01,01`
+01,01,07,-1,04,-1,-1,01,01,01`
+01,01,07,-1,-1,-1,-1,01,03,01`
+01,01,07,01,04,04,04,01,07,01`
+01,01,07,01,-1,02,-1,01,-1,01`
+01,-1,-1,01,01,01,01,01,-1,01`
+01,-1,-1,-1,-1,-1,-1,-1,-1,01`
+01,01,01,01,01,01,01,-1,-1,01`
+01,01,01,01,01,01,01,01,01,01`
+01,01,01,01,01,01,01,01,01,01`
+ITTFTLPuzzleEnd
+```
+
 # I'm Too Tired For This Life +13 by xxuurruuii
 
 ```
@@ -80,5 +154,63 @@ LAYER 0:`
 01,-1,-1,-1,-1,-1,-1,-1,-1,-1,01`
 01,01,01,01,01,01,01,01,-1,-1,01`
 01,01,01,01,01,01,01,01,01,01,01`
+ITTFTLPuzzleEnd
+```
+
+# Mutant Butterfly by Green
+
+```
+ITTFTLPuzzleStart: Mutant Butterfly by Green`
+{"layers":3,"level_author":"Green","level_name":"Mutant Butterfly","level_replay":"Mutant Butterfly$mturn=166$ddwdasaawdsdwdsdwaasaawdsdwdsdwaawaasdsdwsdsawddsawaawdsddssaawwsddwwawsdsawdwdsdsasaaawwawdsdddddsasaaaaaawdwwdsssddwasawsaawwsdddddwsaaawasawsddddwasawsaaawwsdddwaa","map_x_max":13,"map_y_max":14,"starting_hp":2,"target_sky":"0a0a16"}`
+LAYER 0:`
+-1,-1,-1,-1,01,01,01,01,01,01,01,01,01,01`
+01,01,01,-1,01,01,01,01,01,01,01,01,01,01`
+01,-1,01,-1,-1,01,01,01,01,01,01,01,01,-1`
+01,01,14,-1,-1,-1,01,01,01,01,01,01,-1,-1`
+-1,01,01,01,01,01,01,01,01,01,01,01,01,-1`
+-1,-1,01,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,01`
+-1,-1,01,01,-1,-1,-1,-1,-1,08,08,08,08,01`
+01,01,01,-1,-1,-1,-1,-1,02,-1,-1,-1,-1,01`
+-1,-1,01,01,08,08,08,08,-1,-1,-1,-1,-1,01`
+-1,-1,01,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,01`
+-1,01,01,01,01,01,01,01,01,01,01,01,01,-1`
+01,01,15,-1,-1,-1,01,01,01,01,01,01,-1,-1`
+01,-1,01,-1,-1,01,01,01,01,01,01,01,01,-1`
+01,01,01,-1,01,01,01,01,01,01,01,01,01,01`
+-1,-1,-1,-1,01,01,01,01,01,01,01,01,01,01`
+`
+LAYER 1:`
+-1,-1,-1,-1,16,13,16,13,16,13,16,13,16,13`
+-1,-1,-1,-1,-1,16,13,16,13,16,13,16,13,-1`
+-1,-1,-1,-1,-1,-1,16,13,16,13,16,13,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,16,13,16,13,-1,-1,-1`
+-1,-1,01,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,04,-1,04,-1,04,-1,04,-1,-1`
+-1,01,01,-1,-1,-1,-1,-1,13,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,04,-1,04,-1,04,-1,04,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,01,-1,-1,-1,-1,16,13,16,13,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,16,13,16,13,16,13,-1,-1`
+-1,-1,-1,-1,-1,16,13,16,13,16,13,16,13,-1`
+-1,-1,-1,-1,16,13,16,13,16,13,16,13,16,13`
+-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
+`
+LAYER 2:`
+-1,-1,-1,-1,-1,14,14,14,14,14,14,14,14,-1`
+-1,-1,-1,-1,-1,15,15,15,15,15,15,15,15,-1`
+-1,-1,-1,-1,-1,-1,15,14,14,14,14,15,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,15,15,15,15,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,15,-1,15,-1,15,-1,15,-1,-1`
+-1,-1,01,-1,-1,-1,-1,-1,16,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,14,-1,14,-1,14,-1,14,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,14,14,14,14,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,14,15,15,15,15,14,-1,-1`
+-1,-1,-1,-1,-1,14,14,14,14,14,14,14,14,-1`
+-1,-1,-1,-1,-1,15,15,15,15,15,15,15,15,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
 ITTFTLPuzzleEnd
 ```
