@@ -79,6 +79,24 @@ LAYER 0:`
 ITTFTLPuzzleEnd
 ```
 
+# big storage room by xxuurruuii
+
+```
+ITTFTLPuzzleStart: big storage room by xxuurruuii`
+{"layers":1,"level_author":"xxuurruuii","level_name":"big storage room","level_replay":"big storage room$mturn=191$sdwawwddwddsdssaawdsaaswddddwaaaasasdwwwwdwddsswaasassssdawwdddaassddaawwddwwsaassdddaaawwwwddassssddddaaaawwwwdwdsassssdddddaaaaawwddwasaassdddddsdwaaaaaawwwssddddddwsaaaaaawwdwassddddddwwww","map_x_max":9,"map_y_max":8,"starting_hp":2,"target_sky":"0a0a16"}`
+LAYER 0:`
+-1,-1,01,01,01,01,01,-1,-1,-1`
+-1,01,01,-1,-1,-1,01,01,01,01`
+-1,01,-1,-1,-1,-1,-1,01,03,01`
+-1,01,02,05,-1,-1,-1,01,07,01`
+01,01,04,-1,-1,-1,-1,01,-1,01`
+01,-1,-1,01,01,01,01,01,-1,01`
+01,-1,-1,-1,-1,-1,-1,-1,-1,01`
+01,01,01,01,01,01,01,-1,-1,01`
+-1,-1,-1,-1,-1,-1,01,01,01,01`
+ITTFTLPuzzleEnd
+```
+
 # Multipush by xxuurruuii
 
 ```
