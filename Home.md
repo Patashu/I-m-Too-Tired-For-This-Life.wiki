@@ -272,3 +272,43 @@ LAYER 0:`
 01,01,01,01,01,01,01,01,01,01,01`
 ITTFTLPuzzleEnd
 ```
+
+# Crys- I mean Heart Stack by Onatron & Green
+
+```
+ITTFTLPuzzleStart: Crys- I mean Heart Stack by Onatron & Green`
+{"layers":3,"level_author":"Onatron & Green","level_name":"Crys- I mean Heart Stack","level_replay":"Crys- I mean Heart Stack$mturn=217$ddaawswadwdaaassddddddwwaaddssaaaaaawwdwswwwadwaddwwwadwwadwwadwwadadssssswwwwdassssdawwwwddassssswwddwwawddsdwwadwwadswdwadsddwadsssddwwaaaasssssswwwddddawwdddddsssssssaaaaaaddddddwwwwwwwaaaaasssddaawwwaaasssddaddddw","map_x_max":8,"map_y_max":8,"max_max_hp":10,"min_max_hp":0,"starting_hp":0,"target_sky":"0a0a16"}`
+LAYER 0:`
+-1,-1,04,-1,-1,-1,-1,-1,-1`
+-1,-1,04,18,-1,-1,01,01,01`
+-1,-1,06,-1,-1,-1,01,03,01`
+-1,-1,06,25,-1,-1,24,24,01`
+-1,-1,06,18,18,01,01,01,01`
+-1,-1,06,18,18,-1,-1,-1,-1`
+38,-1,06,18,18,-1,-1,-1,-1`
+02,-1,06,-1,-1,-1,-1,-1,-1`
+01,01,01,01,01,-1,-1,-1,-1`
+`
+LAYER 1:`
+-1,-1,41,-1,-1,-1,-1,-1,-1`
+-1,-1,41,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+41,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+`
+LAYER 2:`
+-1,-1,14,-1,-1,-1,-1,-1,-1`
+-1,-1,14,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+ITTFTLPuzzleEnd
+```
