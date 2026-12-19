@@ -315,7 +315,15 @@ ITTFTLPuzzleEnd
 
 # Tower of Power by xxuurruuii
 
-(Showcase of a widget intended to take a tetrational amount of steps to solve, growing like f(n+1) = 4^f(n). Fully enclose the ends of the puzzle to force the widget to be traversed. No guarantees you can input the solution in your lifetime or before the game becomes unplayable, but if the proof is correct it has a finite solution...)
+demonstration of a tetrational strength gadget (suggesting implementing a turing machine is possible in ITTFTL), not intended to be played by humans. author explanation:
+
+the level shows **1** group, it has 3 counters let's call them A1, B1, C1
+1. when you enter A1, you turn off A1, spend at least 2*A1 steps to let A1=0, then turn on A1 and leave for B1
+2. when you enter B1, you turn off B1, spend at least 2*B1 steps to let B1=0, then turn on B1 and leave for C1
+3. in one row of A1&B1, we get A1 *= 4
+4. when you enter C1, you turn off C1 permanently, decrease C1 by 1, and go back to A1 if C1 != 0, go to A2 if C1 = 0
+5. to clear C1, you need to let A1 *= 4 for C1 times, this makes A1 \*= 4^C1 and C2 = 4^C1
+if we keep stacking this structure, we get C3 = 4^C2, C4 = 4^C3, ..., which makes it a tower of power
 
 ```
 ITTFTLPuzzleStart: Tower of Power by xxuurruuii`
